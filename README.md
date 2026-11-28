@@ -5,6 +5,12 @@
 <h1 align="center">Accept Crypto</h1>
 <p align="center"><strong>Self-Hosted. Your wallets. Your crypto checkout</strong></p>
 
+Wholly Crypto is a **self-hosted, non-custodial crypto payment processor** for
+Bitcoin, Ethereum, Solana, Tron, USDT, USDC to receive crypto payments across **30 blockchain networks**.
+Run it on your Linux server, accept crypto into merchant-controlled wallets and
+manage checkout, invoices, sweeps and optional exchange conversion from one console.
+Customers can also use an approved **fiat-to-crypto on-ramp** without owning crypto first.
+
 <h2 align="center">Crypto Payment Gateway</h2>
 <p align="center">Accept Bitcoin and stablecoins, offer fiat-to-crypto payments and automate what happens after checkout.</p>
 
@@ -22,12 +28,6 @@
   <a href="https://www.whollycrypto.com/demo/">Checkout demo</a> ·
   <a href="https://github.com/whollycrypto-com/whollycrypto/issues">Issues &amp; ideas</a>
 </p>
-
-Wholly Crypto is a **self-hosted, non-custodial crypto payment processor** for
-Bitcoin, Ethereum, Solana, USDT, USDC and payments across **30 blockchain networks**.
-Run it on your Linux server, accept crypto into merchant-controlled wallets and
-manage checkout, invoices, sweeps and optional exchange conversion from one console.
-Customers can also use an approved **fiat-to-crypto on-ramp** without owning crypto first.
 
 This is the official **merchant release distribution** repository. The merchant
 application is proprietary; the official SDKs and shop plugins have their own licenses.
