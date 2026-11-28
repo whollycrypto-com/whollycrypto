@@ -3,10 +3,9 @@
 </p>
 
 <h1 align="center">Accept Crypto</h1>
+<p align="center"><strong>Self-Hosted. Your wallets. Your crypto checkout</strong></p>
 
 <h2 align="center">Crypto Payment Gateway</h2>
-
-<p align="center"><strong>Self-Hosted. Your wallets. Your crypto checkout</strong></p>
 <p align="center">Accept Bitcoin and stablecoins, offer fiat-to-crypto payments and automate what happens after checkout.</p>
 
 <p align="center">
