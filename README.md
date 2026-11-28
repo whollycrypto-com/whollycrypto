@@ -2,9 +2,11 @@
   <a href="https://www.whollycrypto.com/"><img src="https://www.whollycrypto.com/apple-touch-icon.png" alt="Wholly Crypto logo" width="88" height="88"></a>
 </p>
 
-<h1 align="center">Wholly Crypto: Self-Hosted Crypto Payment Gateway</h1>
+<h1 align="center">Accept Crypto</h1>
 
-<p align="center"><strong>Your server. Your wallets. Your crypto checkout.</strong></p>
+<h2 align="center">Crypto Payment Gateway</h2>
+
+<p align="center"><strong>Self-Hosted. Your wallets. Your crypto checkout</strong></p>
 <p align="center">Accept Bitcoin and stablecoins, offer fiat-to-crypto payments and automate what happens after checkout.</p>
 
 <p align="center">
