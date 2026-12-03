@@ -17,7 +17,7 @@ if [[ "${1:-}" == "--help" ]]; then
     '         --additional-domain example.net --currency EUR --basic-user admin' \
     '         --basic-password-file /root/private-password.txt (optional; never pass passwords as arguments)' \
     'Interactive setup asks for your choices; merchant.*, pay.* and api.* are defaults.' \
-    'Point every hostname directly to this VPS. Open TCP 80/443 in server and provider firewalls, and keep SSH allowed.' \
+    'Point every hostname directly to this VPS. Open TCP 80/443 in server and provider firewalls.' \
     'Existing installations: whollycrypto update'
   exit 0
 fi
