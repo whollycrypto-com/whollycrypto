@@ -180,7 +180,7 @@ The native installation uses PostgreSQL and Nginx. Blockchain nodes run separate
 
 Read the [supported distributions and requirements](https://www.whollycrypto.com/documentation/#requirements).
 These sizes assume a minimal server image. Allow inbound **TCP 80/443** in both
-VPS and provider firewalls and keep SSH access. With Cloudflare, use DNS-only
+VPS and provider firewalls. With Cloudflare, use DNS-only
 during installation; turn the proxy back on after domain validation finishes.
 
 ```bash
