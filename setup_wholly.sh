@@ -5,6 +5,7 @@ export PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 
 if [[ "${1:-}" == "--help" ]]; then
   printf '%s\n' 'Wholly Crypto fresh-VPS setup — Linux x86-64, systemd, root' \
+    'Recommended: Ubuntu 24.04+ or Debian 12+. HTTP/2 and ssl_reject_handshake require Nginx 1.19.4+.' \
     'Ubuntu 22.04+, Debian 12+, Fedora 42+, Rocky/Alma/RHEL/Oracle/CentOS Stream 9–10,' \
     'openSUSE Leap 16/Tumbleweed, Arch Linux (also Mint 21+, Pop!_OS 22+, Manjaro and EndeavourOS).' \
     'Requires Python 3.9+, systemd 247+, 2 GB RAM and 3 GB free disk plus data/backups.' \
@@ -16,8 +17,9 @@ if [[ "${1:-}" == "--help" ]]; then
     'Options: --merchant-subdomain panel --pay-subdomain checkout --api-subdomain gateway' \
     '         --additional-domain example.net --currency EUR --basic-user admin' \
     '         --basic-password-file /root/private-password.txt (optional; never pass passwords as arguments)' \
-    'Interactive setup asks for your choices; merchant.*, pay.* and api.* are defaults.' \
+    'Interactive setup lets you edit your choices and retry DNS. Defaults are merchant.*, pay.* and api.*.' \
     'Point every hostname directly to this VPS. Open TCP 80/443 in server and provider firewalls.' \
+    'Choose permanent Merchant or Operator mode in your browser after installing.' \
     'Existing installations: whollycrypto update'
   exit 0
 fi
@@ -66,7 +68,7 @@ bootstrap_ca=false
 for bundle in /etc/ssl/certs/ca-certificates.crt /etc/pki/tls/certs/ca-bundle.crt /etc/ssl/ca-bundle.pem; do
   [[ ! -s "$bundle" ]] || bootstrap_ca=true
 done
-if ! command -v python3 >/dev/null || ! command -v openssl >/dev/null || ! command -v ip >/dev/null || [[ "$bootstrap_ca" != true ]]; then
+if ! command -v ss >/dev/null || ! command -v python3 >/dev/null || ! command -v openssl >/dev/null || ! command -v ip >/dev/null || [[ "$bootstrap_ca" != true ]]; then
   if [[ "$bootstrap_check" == true ]]; then
     printf 'Linux family: %s. Install python3, openssl, ca-certificates and iproute/iproute2 to run the signed compatibility check. No packages were installed.\n' "$bootstrap_family" >&2
     exit 1
